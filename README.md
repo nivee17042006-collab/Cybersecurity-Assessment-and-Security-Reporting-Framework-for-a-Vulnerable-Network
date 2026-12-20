@@ -276,3 +276,25 @@ Major_Project/
     ├── nmap_enterprise_full_assessment.nmap                      # 65535-port Nmap Scan
     ├── nmap_enterprise_vuln_scripts.nmap                         # NSE Vulnerability Audit
     └── nmap_assessment_report.xml                                # Machine-Readable XML
+
+Output Screenshots
+
+Visual snapshots rendered from the repository's assessment output files (assessment_summary.json, Nmap scan logs, Wireshark stream reconstruction, and host/web/SMB/credential audits):
+
+1. Assessment Summary & JSON Overview
+
+Preview unavailable
+
+Open Ports Discovered: 27
+Vulnerability Breakdown: 5 CRITICAL, 8 HIGH, 4 MEDIUM, 3 LOW
+Source File: assessment_summary.json
+2. Nmap Full Scan & NSE Vulnerability Audit
+
+Preview unavailable
+
+Source Files: nmap_enterprise_full_assessment.nmap, nmap_enterprise_vuln_scripts.nmap
+3. Wireshark Packet Inspection & Host Audit Evidence
+
+Preview unavailable
+
+Source Files: wireshark_packet_analysis_report.txt, 01_linux_service_audit.txt, 02_nikto_web_assessment.txt, 03_enum4linux_smb_audit.txt, 04_credential_bruteforce_audit.txt
